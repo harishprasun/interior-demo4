@@ -1,0 +1,2014 @@
+[
+ {
+  "id": "home",
+  "path": "",
+  "label": "Home",
+  "group": null,
+  "sections": [
+   {
+    "id": "hero",
+    "label": "Hero banner"
+   },
+   {
+    "id": "trust",
+    "label": "Trust strip"
+   },
+   {
+    "id": "portfolio",
+    "label": "Portfolio preview"
+   },
+   {
+    "id": "services",
+    "label": "Services"
+   },
+   {
+    "id": "showreel",
+    "label": "Signature showreel"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "why",
+    "label": "Why choose us"
+   },
+   {
+    "id": "testimonials",
+    "label": "Testimonials"
+   },
+   {
+    "id": "pricing",
+    "label": "Pricing"
+   },
+   {
+    "id": "areas",
+    "label": "Service areas"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "instagram",
+    "label": "Instagram gallery"
+   },
+   {
+    "id": "contact",
+    "label": "Contact and booking"
+   }
+  ]
+ },
+ {
+  "id": "about",
+  "path": "about/",
+  "label": "About Us",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "story",
+    "label": "Our story"
+   },
+   {
+    "id": "values",
+    "label": "Values"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "services",
+  "path": "services/",
+  "label": "All Services",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "home-interior",
+    "label": "Home Interior"
+   },
+   {
+    "id": "office-interior",
+    "label": "Office Interior"
+   },
+   {
+    "id": "commercial-interior",
+    "label": "Commercial Interior"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "projects",
+  "path": "projects/",
+  "label": "Projects",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "list",
+    "label": "Projects list"
+   },
+   {
+    "id": "project0",
+    "label": "Warm minimal 3BHK"
+   },
+   {
+    "id": "project1",
+    "label": "Indo-modern family home"
+   },
+   {
+    "id": "project2",
+    "label": "Compact 2BHK makeover"
+   },
+   {
+    "id": "project3",
+    "label": "Tech office floor"
+   },
+   {
+    "id": "project4",
+    "label": "Boutique showroom"
+   },
+   {
+    "id": "project5",
+    "label": "All-day café"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "gallery",
+  "path": "gallery/",
+  "label": "Gallery",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "grid",
+    "label": "Photo grid"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "portfolio",
+  "path": "portfolio/",
+  "label": "Portfolio",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "grid",
+    "label": "Photo grid"
+   },
+   {
+    "id": "collections",
+    "label": "Collections"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "pf-modular-kitchen",
+  "path": "portfolio/modular-kitchen/",
+  "label": "Modular Kitchen Portfolio",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "grid",
+    "label": "Photo grid"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "pf-pooja-shelves",
+  "path": "portfolio/pooja-shelves/",
+  "label": "Pooja Shelves Portfolio",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "grid",
+    "label": "Photo grid"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "pf-wardrobes",
+  "path": "portfolio/wardrobes/",
+  "label": "Wardrobe Portfolio",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "grid",
+    "label": "Photo grid"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "process",
+  "path": "process/",
+  "label": "Our Process",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "steps",
+    "label": "Steps"
+   },
+   {
+    "id": "why",
+    "label": "Why choose us"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "testimonials",
+  "path": "testimonials/",
+  "label": "Testimonials",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "testimonials",
+    "label": "Testimonials"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "faq",
+  "path": "faq/",
+  "label": "FAQ",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "pricing",
+  "path": "pricing/",
+  "label": "Pricing",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "pricing",
+    "label": "Pricing"
+   },
+   {
+    "id": "factors",
+    "label": "Cost factors"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "service-areas",
+  "path": "service-areas/",
+  "label": "Service Areas",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "list",
+    "label": "Areas"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "contact",
+  "path": "contact/",
+  "label": "Contact Us",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "contact",
+    "label": "Contact and booking"
+   }
+  ]
+ },
+ {
+  "id": "privacy-policy",
+  "path": "privacy-policy/",
+  "label": "Privacy Policy",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "content",
+    "label": "Content"
+   }
+  ]
+ },
+ {
+  "id": "terms-and-conditions",
+  "path": "terms-and-conditions/",
+  "label": "Terms & Conditions",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "content",
+    "label": "Content"
+   }
+  ]
+ },
+ {
+  "id": "cookie-policy",
+  "path": "cookie-policy/",
+  "label": "Cookie Policy",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "content",
+    "label": "Content"
+   }
+  ]
+ },
+ {
+  "id": "disclaimer",
+  "path": "disclaimer/",
+  "label": "Disclaimer",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "content",
+    "label": "Content"
+   }
+  ]
+ },
+ {
+  "id": "refund-and-return-policy",
+  "path": "refund-and-return-policy/",
+  "label": "Refund & Return Policy",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "content",
+    "label": "Content"
+   }
+  ]
+ },
+ {
+  "id": "sitemap",
+  "path": "sitemap/",
+  "label": "Sitemap",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "list",
+    "label": "All pages"
+   }
+  ]
+ },
+ {
+  "id": "image-credits",
+  "path": "image-credits/",
+  "label": "Image Credits",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "list",
+    "label": "Credits"
+   }
+  ]
+ },
+ {
+  "id": "home-interior",
+  "path": "services/home-interior/",
+  "label": "Home Interior",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "list",
+    "label": "Services list"
+   },
+   {
+    "id": "why",
+    "label": "Why choose us"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-interior-style",
+  "path": "services/home-interior/interior-style/",
+  "label": "Interior Style",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-wardrobes-and-loft",
+  "path": "services/home-interior/wardrobes-and-loft/",
+  "label": "Wardrobes And Loft",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-crockery-unit",
+  "path": "services/home-interior/crockery-unit/",
+  "label": "Crockery Unit",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-living-room-interior",
+  "path": "services/home-interior/living-room-interior/",
+  "label": "Living Room Interior",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-electrical-and-plumbing-work",
+  "path": "services/home-interior/electrical-and-plumbing-work/",
+  "label": "Electrical and Plumbing Work",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-bathroom-interior",
+  "path": "services/home-interior/bathroom-interior/",
+  "label": "Bathroom Interior",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-wallpaper-design",
+  "path": "services/home-interior/wallpaper-design/",
+  "label": "Wallpaper Design",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-modular-kitchen-design",
+  "path": "services/home-interior/modular-kitchen-design/",
+  "label": "Modular Kitchen Design",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-tv-unit",
+  "path": "services/home-interior/tv-unit/",
+  "label": "TV Unit",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-outdoor-utility-area-space-planning",
+  "path": "services/home-interior/outdoor-utility-area-space-planning/",
+  "label": "Outdoor Utility Area Space Planning",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-dining-room-interior",
+  "path": "services/home-interior/dining-room-interior/",
+  "label": "Dining Room Interior",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-bedroom-interior",
+  "path": "services/home-interior/bedroom-interior/",
+  "label": "Bedroom Interior",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-indoor-space-planning",
+  "path": "services/home-interior/indoor-space-planning/",
+  "label": "Indoor Space Planning",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "h-home-painting-services",
+  "path": "services/home-interior/home-painting-services/",
+  "label": "Home Painting Services",
+  "group": "home-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "office-interior",
+  "path": "services/office-interior/",
+  "label": "Office Interior",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "list",
+    "label": "Services list"
+   },
+   {
+    "id": "why",
+    "label": "Why choose us"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-glazing-cladding",
+  "path": "services/office-interior/glazing-cladding/",
+  "label": "Glazing Cladding",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-false-ceiling",
+  "path": "services/office-interior/false-ceiling/",
+  "label": "False Ceiling",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-flooring-designs",
+  "path": "services/office-interior/flooring-designs/",
+  "label": "Flooring Designs",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-cctv",
+  "path": "services/office-interior/cctv/",
+  "label": "CCTV",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-access-control-system",
+  "path": "services/office-interior/access-control-system/",
+  "label": "Access Control System",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-hvac-works",
+  "path": "services/office-interior/hvac-works/",
+  "label": "HVAC Works",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-door-system",
+  "path": "services/office-interior/door-system/",
+  "label": "Door System",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-cabin-and-partitions",
+  "path": "services/office-interior/cabin-and-partitions/",
+  "label": "Cabin And Partitions",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-wall-designs",
+  "path": "services/office-interior/wall-designs/",
+  "label": "Wall Designs",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-fire-and-safety",
+  "path": "services/office-interior/fire-and-safety/",
+  "label": "Fire and Safety",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-lights-works",
+  "path": "services/office-interior/lights-works/",
+  "label": "Lights Works",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-network-control",
+  "path": "services/office-interior/network-control/",
+  "label": "Network Control",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "o-video-conferencing-works",
+  "path": "services/office-interior/video-conferencing-works/",
+  "label": "Video Conferencing Works",
+  "group": "office-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "commercial-interior",
+  "path": "services/commercial-interior/",
+  "label": "Commercial Interior",
+  "group": null,
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "list",
+    "label": "Services list"
+   },
+   {
+    "id": "why",
+    "label": "Why choose us"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-glazing-cladding",
+  "path": "services/commercial-interior/glazing-cladding/",
+  "label": "Glazing Cladding",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-false-ceiling",
+  "path": "services/commercial-interior/false-ceiling/",
+  "label": "False Ceiling",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-flooring-designs",
+  "path": "services/commercial-interior/flooring-designs/",
+  "label": "Flooring Designs",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-cctv",
+  "path": "services/commercial-interior/cctv/",
+  "label": "CCTV",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-access-control-system",
+  "path": "services/commercial-interior/access-control-system/",
+  "label": "Access Control System",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-hvac-works",
+  "path": "services/commercial-interior/hvac-works/",
+  "label": "HVAC Works",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-door-system",
+  "path": "services/commercial-interior/door-system/",
+  "label": "Door System",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-cabin-and-partitions",
+  "path": "services/commercial-interior/cabin-and-partitions/",
+  "label": "Cabin And Partitions",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-wall-designs",
+  "path": "services/commercial-interior/wall-designs/",
+  "label": "Wall Designs",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-fire-and-safety",
+  "path": "services/commercial-interior/fire-and-safety/",
+  "label": "Fire and Safety",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-lights-works",
+  "path": "services/commercial-interior/lights-works/",
+  "label": "Lights Works",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-network-control",
+  "path": "services/commercial-interior/network-control/",
+  "label": "Network Control",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ },
+ {
+  "id": "c-video-conferencing-works",
+  "path": "services/commercial-interior/video-conferencing-works/",
+  "label": "Video Conferencing Works",
+  "group": "commercial-interior",
+  "sections": [
+   {
+    "id": "intro",
+    "label": "Page banner"
+   },
+   {
+    "id": "overview",
+    "label": "Overview"
+   },
+   {
+    "id": "gallery",
+    "label": "Gallery"
+   },
+   {
+    "id": "process",
+    "label": "Working process"
+   },
+   {
+    "id": "faq",
+    "label": "FAQ"
+   },
+   {
+    "id": "related",
+    "label": "Related services"
+   },
+   {
+    "id": "cta",
+    "label": "Call to action"
+   }
+  ]
+ }
+]

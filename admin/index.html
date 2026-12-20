@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob:; frame-src 'self'; connect-src 'self' https://api.github.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Website admin</title>
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<script defer src="../assets/js/site-config.js"></script><script defer src="../assets/js/xlsx.js"></script><script defer src="../assets/js/core.js"></script><script defer src="../assets/js/admin-common.js"></script><script defer src="../assets/js/admin.js"></script>
+</head>
+<body class="admin" data-page="admin">
+<main class="a-login" id="a-login">
+ <form class="a-card" id="a-login-form" novalidate>
+  <div class="a-brand"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 2 38 20 20 38 2 20Z"/><path d="M13 27V19a7 7 0 0 1 14 0v8"/><path d="M20 12v15M9 27h22"/></svg><span>Website admin</span></div>
+  <h1>Sign in</h1>
+  <div class="a-field"><label for="l-id">Website ID</label><input id="l-id" name="id" autocomplete="username" autocapitalize="none" spellcheck="false" required><small>Shown in your unique link after "?c=". Leave empty for the default demo.</small></div>
+  <div class="a-field"><label for="l-pw">Password</label><input id="l-pw" name="password" type="password" autocomplete="current-password" required></div>
+  <button class="a-btn a-btn--primary" type="submit">Sign in</button>
+  <p id="l-msg" role="alert"></p>
+ </form>
+</main>
+<div class="a-app" id="a-app" hidden>
+ <header class="a-top"><div class="a-brand"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 2 38 20 20 38 2 20Z"/><path d="M13 27V19a7 7 0 0 1 14 0v8"/><path d="M20 12v15M9 27h22"/></svg><span id="a-who">Admin</span></div><div class="a-row"><a class="a-btn a-btn--sm" href="editor.html">Visual editor</a><button class="a-btn a-btn--sm" id="a-logout" type="button">Sign out</button></div></header>
+ <nav class="a-tabs" aria-label="Dashboard sections">
+  <button class="a-tab" type="button" data-view="overview">Overview</button>
+  <button class="a-tab" type="button" data-view="business">Business details</button>
+  <button class="a-tab" type="button" data-view="theme">Colours &amp; fonts</button>
+  <button class="a-tab" type="button" data-view="pages">Pages &amp; sections</button>
+  <button class="a-tab" type="button" data-view="media">Media library</button>
+  <button class="a-tab" type="button" data-view="publish">Publish</button>
+ </nav>
+ <main class="a-main" id="a-main" tabindex="-1"></main>
+</div>
+</body>
+</html>

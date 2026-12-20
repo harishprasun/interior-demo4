@@ -1,0 +1,4588 @@
+{
+ "source": "Pexels (https://www.pexels.com) – Pexels License",
+ "variants": {
+  "d": "desktop 1600x900 (16:9)",
+  "t": "tablet 1200x900 (4:3)",
+  "m": "mobile 800x1000 (4:5)"
+ },
+ "hero": [
+  {
+   "id": "hero-1",
+   "pexelsId": 27059629,
+   "source": "https://www.pexels.com/photo/27059629/",
+   "files": {
+    "d": "assets/images/hero/hero-1-d.webp",
+    "t": "assets/images/hero/hero-1-t.webp",
+    "m": "assets/images/hero/hero-1-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1920,
+     1080
+    ],
+    "t": [
+     1536,
+     1152
+    ],
+    "m": [
+     900,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "hero-2",
+   "pexelsId": 41491700,
+   "source": "https://www.pexels.com/photo/41491700/",
+   "files": {
+    "d": "assets/images/hero/hero-2-d.webp",
+    "t": "assets/images/hero/hero-2-t.webp",
+    "m": "assets/images/hero/hero-2-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1920,
+     1080
+    ],
+    "t": [
+     1536,
+     1152
+    ],
+    "m": [
+     900,
+     1350
+    ]
+   }
+  },
+  {
+   "id": "hero-3",
+   "pexelsId": 10153051,
+   "source": "https://www.pexels.com/photo/10153051/",
+   "files": {
+    "d": "assets/images/hero/hero-3-d.webp",
+    "t": "assets/images/hero/hero-3-t.webp",
+    "m": "assets/images/hero/hero-3-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1920,
+     1080
+    ],
+    "t": [
+     1536,
+     1152
+    ],
+    "m": [
+     900,
+     1350
+    ]
+   }
+  }
+ ],
+ "images": [
+  {
+   "id": "living-01",
+   "category": "living",
+   "pexelsId": 27059629,
+   "source": "https://www.pexels.com/photo/27059629/",
+   "license": "Pexels License (free to use)",
+   "alt": "Sunlit living room with a sculptural wooden coffee table and cream sofas",
+   "files": {
+    "d": "assets/images/living/living-01-d.webp",
+    "t": "assets/images/living/living-01-t.webp",
+    "m": "assets/images/living/living-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1800
+   ],
+   "usedOn": [
+    "h-interior-style"
+   ],
+   "note": ""
+  },
+  {
+   "id": "living-02",
+   "category": "living",
+   "pexelsId": 27059630,
+   "source": "https://www.pexels.com/photo/27059630/",
+   "license": "Pexels License (free to use)",
+   "alt": "Warm living room with backlit niches and a neutral palette",
+   "files": {
+    "d": "assets/images/living/living-02-d.webp",
+    "t": "assets/images/living/living-02-t.webp",
+    "m": "assets/images/living/living-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1800
+   ],
+   "usedOn": [
+    "h-living-room-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "living-03",
+   "category": "living",
+   "pexelsId": 31737839,
+   "source": "https://www.pexels.com/photo/31737839/",
+   "license": "Pexels License (free to use)",
+   "alt": "Open-plan living and dining space with soft cove lighting",
+   "files": {
+    "d": "assets/images/living/living-03-d.webp",
+    "t": "assets/images/living/living-03-t.webp",
+    "m": "assets/images/living/living-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-interior-style"
+   ],
+   "note": ""
+  },
+  {
+   "id": "living-04",
+   "category": "living",
+   "pexelsId": 39733022,
+   "source": "https://www.pexels.com/photo/39733022/",
+   "license": "Pexels License (free to use)",
+   "alt": "Contemporary living room with layered ceiling lights and warm wood",
+   "files": {
+    "d": "assets/images/living/living-04-d.webp",
+    "t": "assets/images/living/living-04-t.webp",
+    "m": "assets/images/living/living-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1350
+   ],
+   "usedOn": [
+    "h-living-room-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "living-05",
+   "category": "living",
+   "pexelsId": 39829265,
+   "source": "https://www.pexels.com/photo/39829265/",
+   "license": "Pexels License (free to use)",
+   "alt": "Elegant living room with a statement chandelier and wood-panelled wall",
+   "files": {
+    "d": "assets/images/living/living-05-d.webp",
+    "t": "assets/images/living/living-05-t.webp",
+    "m": "assets/images/living/living-05-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1350
+   ],
+   "usedOn": [
+    "h-interior-style"
+   ],
+   "note": ""
+  },
+  {
+   "id": "living-06",
+   "category": "living",
+   "pexelsId": 41491585,
+   "source": "https://www.pexels.com/photo/41491585/",
+   "license": "Pexels License (free to use)",
+   "alt": "Long living and dining hall with sculptural decor and ambient lighting",
+   "files": {
+    "d": "assets/images/living/living-06-d.webp",
+    "t": "assets/images/living/living-06-t.webp",
+    "m": "assets/images/living/living-06-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1350
+   ],
+   "usedOn": [
+    "h-living-room-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "living-07",
+   "category": "living",
+   "pexelsId": 41491700,
+   "source": "https://www.pexels.com/photo/41491700/",
+   "license": "Pexels License (free to use)",
+   "alt": "Luxury living room with a marble kitchen island in the background",
+   "files": {
+    "d": "assets/images/living/living-07-d.webp",
+    "t": "assets/images/living/living-07-t.webp",
+    "m": "assets/images/living/living-07-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1350
+   ],
+   "usedOn": [
+    "h-interior-style"
+   ],
+   "note": ""
+  },
+  {
+   "id": "living-08",
+   "category": "living",
+   "pexelsId": 36777892,
+   "source": "https://www.pexels.com/photo/36777892/",
+   "license": "Pexels License (free to use)",
+   "alt": "Bright living room with a round coffee table and garden views",
+   "files": {
+    "d": "assets/images/living/living-08-d.webp",
+    "t": "assets/images/living/living-08-t.webp",
+    "m": "assets/images/living/living-08-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1601
+   ],
+   "usedOn": [
+    "h-living-room-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "living-09",
+   "category": "living",
+   "pexelsId": 6487969,
+   "source": "https://www.pexels.com/photo/6487969/",
+   "license": "Pexels License (free to use)",
+   "alt": "Living room with a wood-panelled media wall and patterned rug",
+   "files": {
+    "d": "assets/images/living/living-09-d.webp",
+    "t": "assets/images/living/living-09-t.webp",
+    "m": "assets/images/living/living-09-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-wallpaper-design"
+   ],
+   "note": "Wood-panelled wall used as the closest wall-covering image on Wallpaper page."
+  },
+  {
+   "id": "living-10",
+   "category": "living",
+   "pexelsId": 7587857,
+   "source": "https://www.pexels.com/photo/7587857/",
+   "license": "Pexels License (free to use)",
+   "alt": "Living room with herringbone flooring and a marble feature wall",
+   "files": {
+    "d": "assets/images/living/living-10-d.webp",
+    "t": "assets/images/living/living-10-t.webp",
+    "m": "assets/images/living/living-10-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-home-painting-services"
+   ],
+   "note": ""
+  },
+  {
+   "id": "living-11",
+   "category": "living",
+   "pexelsId": 20653874,
+   "source": "https://www.pexels.com/photo/20653874/",
+   "license": "Pexels License (free to use)",
+   "alt": "Family living and dining room with a modular seating arrangement",
+   "files": {
+    "d": "assets/images/living/living-11-d.webp",
+    "t": "assets/images/living/living-11-t.webp",
+    "m": "assets/images/living/living-11-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-wallpaper-design"
+   ],
+   "note": "Feature-wall image used on Wallpaper page as closest match."
+  },
+  {
+   "id": "living-12",
+   "category": "living",
+   "pexelsId": 36601407,
+   "source": "https://www.pexels.com/photo/36601407/",
+   "license": "Pexels License (free to use)",
+   "alt": "Living room with a dramatic marble accent wall and blue velvet sofa",
+   "files": {
+    "d": "assets/images/living/living-12-d.webp",
+    "t": "assets/images/living/living-12-t.webp",
+    "m": "assets/images/living/living-12-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3607
+   ],
+   "usedOn": [
+    "h-living-room-interior",
+    "o-wall-designs"
+   ],
+   "note": ""
+  },
+  {
+   "id": "kitchen-01",
+   "category": "kitchen",
+   "pexelsId": 10153051,
+   "source": "https://www.pexels.com/photo/10153051/",
+   "license": "Pexels License (free to use)",
+   "alt": "Modular kitchen with a lit glass crockery unit and timber island",
+   "files": {
+    "d": "assets/images/kitchen/kitchen-01-d.webp",
+    "t": "assets/images/kitchen/kitchen-01-t.webp",
+    "m": "assets/images/kitchen/kitchen-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-modular-kitchen-design"
+   ],
+   "note": ""
+  },
+  {
+   "id": "kitchen-02",
+   "category": "kitchen",
+   "pexelsId": 1643384,
+   "source": "https://www.pexels.com/photo/1643384/",
+   "license": "Pexels License (free to use)",
+   "alt": "Handleless white and wood modular kitchen with under-cabinet lighting",
+   "files": {
+    "d": "assets/images/kitchen/kitchen-02-d.webp",
+    "t": "assets/images/kitchen/kitchen-02-t.webp",
+    "m": "assets/images/kitchen/kitchen-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-electrical-and-plumbing-work",
+    "h-modular-kitchen-design"
+   ],
+   "note": "Used on Electrical & Plumbing page to show under-cabinet lighting."
+  },
+  {
+   "id": "kitchen-03",
+   "category": "kitchen",
+   "pexelsId": 20653871,
+   "source": "https://www.pexels.com/photo/20653871/",
+   "license": "Pexels License (free to use)",
+   "alt": "Modular kitchen with profile lighting and a decorative backsplash",
+   "files": {
+    "d": "assets/images/kitchen/kitchen-03-d.webp",
+    "t": "assets/images/kitchen/kitchen-03-t.webp",
+    "m": "assets/images/kitchen/kitchen-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-modular-kitchen-design"
+   ],
+   "note": ""
+  },
+  {
+   "id": "kitchen-04",
+   "category": "kitchen",
+   "pexelsId": 3926542,
+   "source": "https://www.pexels.com/photo/3926542/",
+   "license": "Pexels License (free to use)",
+   "alt": "Powder-blue modular kitchen with a patterned tile backsplash",
+   "files": {
+    "d": "assets/images/kitchen/kitchen-04-d.webp",
+    "t": "assets/images/kitchen/kitchen-04-t.webp",
+    "m": "assets/images/kitchen/kitchen-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1800
+   ],
+   "usedOn": [
+    "h-modular-kitchen-design"
+   ],
+   "note": ""
+  },
+  {
+   "id": "kitchen-05",
+   "category": "kitchen",
+   "pexelsId": 6301185,
+   "source": "https://www.pexels.com/photo/6301185/",
+   "license": "Pexels License (free to use)",
+   "alt": "White kitchen with a breakfast counter and pendant lights",
+   "files": {
+    "d": "assets/images/kitchen/kitchen-05-d.webp",
+    "t": "assets/images/kitchen/kitchen-05-t.webp",
+    "m": "assets/images/kitchen/kitchen-05-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3505
+   ],
+   "usedOn": [
+    "h-modular-kitchen-design"
+   ],
+   "note": ""
+  },
+  {
+   "id": "kitchen-06",
+   "category": "kitchen",
+   "pexelsId": 7045992,
+   "source": "https://www.pexels.com/photo/7045992/",
+   "license": "Pexels License (free to use)",
+   "alt": "Compact parallel kitchen with tall storage and a built-in fridge",
+   "files": {
+    "d": "assets/images/kitchen/kitchen-06-d.webp",
+    "t": "assets/images/kitchen/kitchen-06-t.webp",
+    "m": "assets/images/kitchen/kitchen-06-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-modular-kitchen-design"
+   ],
+   "note": ""
+  },
+  {
+   "id": "bedroom-01",
+   "category": "bedroom",
+   "pexelsId": 17386970,
+   "source": "https://www.pexels.com/photo/17386970/",
+   "license": "Pexels License (free to use)",
+   "alt": "Bedroom with a teal accent wall, arched mirrors and brass lamps",
+   "files": {
+    "d": "assets/images/bedroom/bedroom-01-d.webp",
+    "t": "assets/images/bedroom/bedroom-01-t.webp",
+    "m": "assets/images/bedroom/bedroom-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-wallpaper-design",
+    "h-bedroom-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "bedroom-02",
+   "category": "bedroom",
+   "pexelsId": 19966757,
+   "source": "https://www.pexels.com/photo/19966757/",
+   "license": "Pexels License (free to use)",
+   "alt": "Calm bedroom with a dresser corner and soft daylight",
+   "files": {
+    "d": "assets/images/bedroom/bedroom-02-d.webp",
+    "t": "assets/images/bedroom/bedroom-02-t.webp",
+    "m": "assets/images/bedroom/bedroom-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-bedroom-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "bedroom-03",
+   "category": "bedroom",
+   "pexelsId": 39725945,
+   "source": "https://www.pexels.com/photo/39725945/",
+   "license": "Pexels License (free to use)",
+   "alt": "Hotel-style bedroom with a panelled headboard and warm lighting",
+   "files": {
+    "d": "assets/images/bedroom/bedroom-03-d.webp",
+    "t": "assets/images/bedroom/bedroom-03-t.webp",
+    "m": "assets/images/bedroom/bedroom-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-bedroom-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "bedroom-04",
+   "category": "bedroom",
+   "pexelsId": 6835135,
+   "source": "https://www.pexels.com/photo/6835135/",
+   "license": "Pexels License (free to use)",
+   "alt": "Classic master bedroom with a ceiling fan and wooden furniture",
+   "files": {
+    "d": "assets/images/bedroom/bedroom-04-d.webp",
+    "t": "assets/images/bedroom/bedroom-04-t.webp",
+    "m": "assets/images/bedroom/bedroom-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-bedroom-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "bedroom-05",
+   "category": "bedroom",
+   "pexelsId": 8135502,
+   "source": "https://www.pexels.com/photo/8135502/",
+   "license": "Pexels License (free to use)",
+   "alt": "Bedroom with a quilted headboard wall and false ceiling lights",
+   "files": {
+    "d": "assets/images/bedroom/bedroom-05-d.webp",
+    "t": "assets/images/bedroom/bedroom-05-t.webp",
+    "m": "assets/images/bedroom/bedroom-05-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-bedroom-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "bedroom-06",
+   "category": "bedroom",
+   "pexelsId": 8251914,
+   "source": "https://www.pexels.com/photo/8251914/",
+   "license": "Pexels License (free to use)",
+   "alt": "Minimal bedroom with natural textures and a low bed",
+   "files": {
+    "d": "assets/images/bedroom/bedroom-06-d.webp",
+    "t": "assets/images/bedroom/bedroom-06-t.webp",
+    "m": "assets/images/bedroom/bedroom-06-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-bedroom-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "wardrobe-01",
+   "category": "wardrobe",
+   "pexelsId": 6580395,
+   "source": "https://www.pexels.com/photo/6580395/",
+   "license": "Pexels License (free to use)",
+   "alt": "Walk-in wardrobe with grey shutters and lit wooden shelves",
+   "files": {
+    "d": "assets/images/wardrobe/wardrobe-01-d.webp",
+    "t": "assets/images/wardrobe/wardrobe-01-t.webp",
+    "m": "assets/images/wardrobe/wardrobe-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-wardrobes-and-loft"
+   ],
+   "note": ""
+  },
+  {
+   "id": "wardrobe-02",
+   "category": "wardrobe",
+   "pexelsId": 6585617,
+   "source": "https://www.pexels.com/photo/6585617/",
+   "license": "Pexels License (free to use)",
+   "alt": "Open wardrobe with full-height oak shelves",
+   "files": {
+    "d": "assets/images/wardrobe/wardrobe-02-d.webp",
+    "t": "assets/images/wardrobe/wardrobe-02-t.webp",
+    "m": "assets/images/wardrobe/wardrobe-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-wardrobes-and-loft"
+   ],
+   "note": ""
+  },
+  {
+   "id": "wardrobe-03",
+   "category": "wardrobe",
+   "pexelsId": 6585745,
+   "source": "https://www.pexels.com/photo/6585745/",
+   "license": "Pexels License (free to use)",
+   "alt": "Dressing room wardrobe with drawers and loft storage",
+   "files": {
+    "d": "assets/images/wardrobe/wardrobe-03-d.webp",
+    "t": "assets/images/wardrobe/wardrobe-03-t.webp",
+    "m": "assets/images/wardrobe/wardrobe-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-wardrobes-and-loft"
+   ],
+   "note": ""
+  },
+  {
+   "id": "wardrobe-04",
+   "category": "wardrobe",
+   "pexelsId": 6585750,
+   "source": "https://www.pexels.com/photo/6585750/",
+   "license": "Pexels License (free to use)",
+   "alt": "Wardrobe interior with drawers, hanging space and loft shelves",
+   "files": {
+    "d": "assets/images/wardrobe/wardrobe-04-d.webp",
+    "t": "assets/images/wardrobe/wardrobe-04-t.webp",
+    "m": "assets/images/wardrobe/wardrobe-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-wardrobes-and-loft"
+   ],
+   "note": ""
+  },
+  {
+   "id": "wardrobe-05",
+   "category": "wardrobe",
+   "pexelsId": 6782348,
+   "source": "https://www.pexels.com/photo/6782348/",
+   "license": "Pexels License (free to use)",
+   "alt": "White wardrobe with corner shelving and shoe storage",
+   "files": {
+    "d": "assets/images/wardrobe/wardrobe-05-d.webp",
+    "t": "assets/images/wardrobe/wardrobe-05-t.webp",
+    "m": "assets/images/wardrobe/wardrobe-05-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    2033
+   ],
+   "usedOn": [
+    "h-wardrobes-and-loft"
+   ],
+   "note": ""
+  },
+  {
+   "id": "wardrobe-06",
+   "category": "wardrobe",
+   "pexelsId": 7045314,
+   "source": "https://www.pexels.com/photo/7045314/",
+   "license": "Pexels License (free to use)",
+   "alt": "Wooden walk-in wardrobe with built-in shelves on both sides",
+   "files": {
+    "d": "assets/images/wardrobe/wardrobe-06-d.webp",
+    "t": "assets/images/wardrobe/wardrobe-06-t.webp",
+    "m": "assets/images/wardrobe/wardrobe-06-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-wardrobes-and-loft"
+   ],
+   "note": ""
+  },
+  {
+   "id": "pooja-01",
+   "category": "pooja",
+   "pexelsId": 34056580,
+   "source": "https://www.pexels.com/photo/34056580/",
+   "license": "Pexels License (free to use)",
+   "alt": "Decorated pooja setup with carved panels and festive flowers",
+   "files": {
+    "d": "assets/images/pooja/pooja-01-d.webp",
+    "t": "assets/images/pooja/pooja-01-t.webp",
+    "m": "assets/images/pooja/pooja-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [],
+   "note": ""
+  },
+  {
+   "id": "pooja-02",
+   "category": "pooja",
+   "pexelsId": 8818730,
+   "source": "https://www.pexels.com/photo/8818730/",
+   "license": "Pexels License (free to use)",
+   "alt": "Carved Ganesha with lit brass lamps in a home pooja corner",
+   "files": {
+    "d": "assets/images/pooja/pooja-02-d.webp",
+    "t": "assets/images/pooja/pooja-02-t.webp",
+    "m": "assets/images/pooja/pooja-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [],
+   "note": ""
+  },
+  {
+   "id": "pooja-03",
+   "category": "pooja",
+   "pexelsId": 9743110,
+   "source": "https://www.pexels.com/photo/9743110/",
+   "license": "Pexels License (free to use)",
+   "alt": "Traditional brass oil lamp glowing in a pooja space",
+   "files": {
+    "d": "assets/images/pooja/pooja-03-d.webp",
+    "t": "assets/images/pooja/pooja-03-t.webp",
+    "m": "assets/images/pooja/pooja-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [],
+   "note": ""
+  },
+  {
+   "id": "pooja-04",
+   "category": "pooja",
+   "pexelsId": 34056592,
+   "source": "https://www.pexels.com/photo/34056592/",
+   "license": "Pexels License (free to use)",
+   "alt": "Traditional brass lamps arranged for a home pooja",
+   "files": {
+    "d": "assets/images/pooja/pooja-04-d.webp",
+    "t": "assets/images/pooja/pooja-04-t.webp",
+    "m": "assets/images/pooja/pooja-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [],
+   "note": ""
+  },
+  {
+   "id": "dining-01",
+   "category": "dining",
+   "pexelsId": 12715504,
+   "source": "https://www.pexels.com/photo/12715504/",
+   "license": "Pexels License (free to use)",
+   "alt": "Modern dining area beside a staircase with black chairs",
+   "files": {
+    "d": "assets/images/dining/dining-01-d.webp",
+    "t": "assets/images/dining/dining-01-t.webp",
+    "m": "assets/images/dining/dining-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1601
+   ],
+   "usedOn": [
+    "h-dining-room-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "dining-02",
+   "category": "dining",
+   "pexelsId": 15948527,
+   "source": "https://www.pexels.com/photo/15948527/",
+   "license": "Pexels License (free to use)",
+   "alt": "Dining table under a trio of woven pendant lights",
+   "files": {
+    "d": "assets/images/dining/dining-02-d.webp",
+    "t": "assets/images/dining/dining-02-t.webp",
+    "m": "assets/images/dining/dining-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3199
+   ],
+   "usedOn": [
+    "h-dining-room-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "dining-03",
+   "category": "dining",
+   "pexelsId": 19846386,
+   "source": "https://www.pexels.com/photo/19846386/",
+   "license": "Pexels License (free to use)",
+   "alt": "Light wood dining set in a bright modern room",
+   "files": {
+    "d": "assets/images/dining/dining-03-d.webp",
+    "t": "assets/images/dining/dining-03-t.webp",
+    "m": "assets/images/dining/dining-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-dining-room-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "dining-04",
+   "category": "dining",
+   "pexelsId": 28273388,
+   "source": "https://www.pexels.com/photo/28273388/",
+   "license": "Pexels License (free to use)",
+   "alt": "Dining room with a terracotta accent wall and globe pendants",
+   "files": {
+    "d": "assets/images/dining/dining-04-d.webp",
+    "t": "assets/images/dining/dining-04-t.webp",
+    "m": "assets/images/dining/dining-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-dining-room-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "dining-05",
+   "category": "dining",
+   "pexelsId": 7168110,
+   "source": "https://www.pexels.com/photo/7168110/",
+   "license": "Pexels License (free to use)",
+   "alt": "Dining room with a round table, chandelier and built-in crockery unit",
+   "files": {
+    "d": "assets/images/dining/dining-05-d.webp",
+    "t": "assets/images/dining/dining-05-t.webp",
+    "m": "assets/images/dining/dining-05-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-crockery-unit",
+    "h-dining-room-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "dining-06",
+   "category": "dining",
+   "pexelsId": 39379963,
+   "source": "https://www.pexels.com/photo/39379963/",
+   "license": "Pexels License (free to use)",
+   "alt": "Dining room with long windows and soft natural light",
+   "files": {
+    "d": "assets/images/dining/dining-06-d.webp",
+    "t": "assets/images/dining/dining-06-t.webp",
+    "m": "assets/images/dining/dining-06-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1920
+   ],
+   "usedOn": [
+    "h-dining-room-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "bathroom-01",
+   "category": "bathroom",
+   "pexelsId": 19889110,
+   "source": "https://www.pexels.com/photo/19889110/",
+   "license": "Pexels License (free to use)",
+   "alt": "Bathroom with a wooden vanity and black tiled shower wall",
+   "files": {
+    "d": "assets/images/bathroom/bathroom-01-d.webp",
+    "t": "assets/images/bathroom/bathroom-01-t.webp",
+    "m": "assets/images/bathroom/bathroom-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-electrical-and-plumbing-work",
+    "h-bathroom-interior"
+   ],
+   "note": "Used on Electrical & Plumbing page as the closest plumbing-related image."
+  },
+  {
+   "id": "bathroom-02",
+   "category": "bathroom",
+   "pexelsId": 6585741,
+   "source": "https://www.pexels.com/photo/6585741/",
+   "license": "Pexels License (free to use)",
+   "alt": "Bathroom with a freestanding tub and black marble walls",
+   "files": {
+    "d": "assets/images/bathroom/bathroom-02-d.webp",
+    "t": "assets/images/bathroom/bathroom-02-t.webp",
+    "m": "assets/images/bathroom/bathroom-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-bathroom-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "bathroom-03",
+   "category": "bathroom",
+   "pexelsId": 7045358,
+   "source": "https://www.pexels.com/photo/7045358/",
+   "license": "Pexels License (free to use)",
+   "alt": "Bathroom with wood-look tiles and a black stone vanity",
+   "files": {
+    "d": "assets/images/bathroom/bathroom-03-d.webp",
+    "t": "assets/images/bathroom/bathroom-03-t.webp",
+    "m": "assets/images/bathroom/bathroom-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-bathroom-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "bathroom-04",
+   "category": "bathroom",
+   "pexelsId": 7533924,
+   "source": "https://www.pexels.com/photo/7533924/",
+   "license": "Pexels License (free to use)",
+   "alt": "Bathroom with green tiles and a glass shower",
+   "files": {
+    "d": "assets/images/bathroom/bathroom-04-d.webp",
+    "t": "assets/images/bathroom/bathroom-04-t.webp",
+    "m": "assets/images/bathroom/bathroom-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-bathroom-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "bathroom-05",
+   "category": "bathroom",
+   "pexelsId": 8089093,
+   "source": "https://www.pexels.com/photo/8089093/",
+   "license": "Pexels License (free to use)",
+   "alt": "Bathroom with copper pendant lights and a floating vanity",
+   "files": {
+    "d": "assets/images/bathroom/bathroom-05-d.webp",
+    "t": "assets/images/bathroom/bathroom-05-t.webp",
+    "m": "assets/images/bathroom/bathroom-05-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-bathroom-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "bathroom-06",
+   "category": "bathroom",
+   "pexelsId": 7031620,
+   "source": "https://www.pexels.com/photo/7031620/",
+   "license": "Pexels License (free to use)",
+   "alt": "Spacious bathroom with grey stone tiles and a soaking tub",
+   "files": {
+    "d": "assets/images/bathroom/bathroom-06-d.webp",
+    "t": "assets/images/bathroom/bathroom-06-t.webp",
+    "m": "assets/images/bathroom/bathroom-06-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-bathroom-interior"
+   ],
+   "note": ""
+  },
+  {
+   "id": "tv-01",
+   "category": "tv",
+   "pexelsId": 14614673,
+   "source": "https://www.pexels.com/photo/14614673/",
+   "license": "Pexels License (free to use)",
+   "alt": "TV unit on a fluted wooden wall with planters",
+   "files": {
+    "d": "assets/images/tv/tv-01-d.webp",
+    "t": "assets/images/tv/tv-01-t.webp",
+    "m": "assets/images/tv/tv-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1348
+   ],
+   "usedOn": [
+    "h-tv-unit"
+   ],
+   "note": ""
+  },
+  {
+   "id": "tv-02",
+   "category": "tv",
+   "pexelsId": 13051217,
+   "source": "https://www.pexels.com/photo/13051217/",
+   "license": "Pexels License (free to use)",
+   "alt": "Floating TV unit with a marble-topped table",
+   "files": {
+    "d": "assets/images/tv/tv-02-d.webp",
+    "t": "assets/images/tv/tv-02-t.webp",
+    "m": "assets/images/tv/tv-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1350
+   ],
+   "usedOn": [
+    "h-tv-unit"
+   ],
+   "note": ""
+  },
+  {
+   "id": "tv-03",
+   "category": "tv",
+   "pexelsId": 7214461,
+   "source": "https://www.pexels.com/photo/7214461/",
+   "license": "Pexels License (free to use)",
+   "alt": "Living room TV wall with wooden cladding",
+   "files": {
+    "d": "assets/images/tv/tv-03-d.webp",
+    "t": "assets/images/tv/tv-03-t.webp",
+    "m": "assets/images/tv/tv-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1602
+   ],
+   "usedOn": [
+    "h-tv-unit"
+   ],
+   "note": ""
+  },
+  {
+   "id": "tv-04",
+   "category": "tv",
+   "pexelsId": 9646752,
+   "source": "https://www.pexels.com/photo/9646752/",
+   "license": "Pexels License (free to use)",
+   "alt": "TV unit with open shelves and a wood-panelled wall",
+   "files": {
+    "d": "assets/images/tv/tv-04-d.webp",
+    "t": "assets/images/tv/tv-04-t.webp",
+    "m": "assets/images/tv/tv-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    2400
+   ],
+   "usedOn": [
+    "h-tv-unit"
+   ],
+   "note": ""
+  },
+  {
+   "id": "tv-05",
+   "category": "tv",
+   "pexelsId": 39338464,
+   "source": "https://www.pexels.com/photo/39338464/",
+   "license": "Pexels License (free to use)",
+   "alt": "Wall-mounted TV over a white low console",
+   "files": {
+    "d": "assets/images/tv/tv-05-d.webp",
+    "t": "assets/images/tv/tv-05-t.webp",
+    "m": "assets/images/tv/tv-05-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-tv-unit"
+   ],
+   "note": ""
+  },
+  {
+   "id": "tv-06",
+   "category": "tv",
+   "pexelsId": 6020432,
+   "source": "https://www.pexels.com/photo/6020432/",
+   "license": "Pexels License (free to use)",
+   "alt": "Wall-mounted TV over a solid wood console",
+   "files": {
+    "d": "assets/images/tv/tv-06-d.webp",
+    "t": "assets/images/tv/tv-06-t.webp",
+    "m": "assets/images/tv/tv-06-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-tv-unit"
+   ],
+   "note": ""
+  },
+  {
+   "id": "crockery-01",
+   "category": "crockery",
+   "pexelsId": 10153046,
+   "source": "https://www.pexels.com/photo/10153046/",
+   "license": "Pexels License (free to use)",
+   "alt": "Illuminated glass-front crockery unit with kitchenware",
+   "files": {
+    "d": "assets/images/crockery/crockery-01-d.webp",
+    "t": "assets/images/crockery/crockery-01-t.webp",
+    "m": "assets/images/crockery/crockery-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-crockery-unit"
+   ],
+   "note": ""
+  },
+  {
+   "id": "crockery-02",
+   "category": "crockery",
+   "pexelsId": 31871391,
+   "source": "https://www.pexels.com/photo/31871391/",
+   "license": "Pexels License (free to use)",
+   "alt": "Wooden crockery cabinet with dishes and glassware",
+   "files": {
+    "d": "assets/images/crockery/crockery-02-d.webp",
+    "t": "assets/images/crockery/crockery-02-t.webp",
+    "m": "assets/images/crockery/crockery-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3360
+   ],
+   "usedOn": [
+    "h-crockery-unit"
+   ],
+   "note": ""
+  },
+  {
+   "id": "crockery-03",
+   "category": "crockery",
+   "pexelsId": 5824840,
+   "source": "https://www.pexels.com/photo/5824840/",
+   "license": "Pexels License (free to use)",
+   "alt": "Open crockery shelves with plates and cups",
+   "files": {
+    "d": "assets/images/crockery/crockery-03-d.webp",
+    "t": "assets/images/crockery/crockery-03-t.webp",
+    "m": "assets/images/crockery/crockery-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-crockery-unit"
+   ],
+   "note": ""
+  },
+  {
+   "id": "office-01",
+   "category": "office",
+   "pexelsId": 33342702,
+   "source": "https://www.pexels.com/photo/33342702/",
+   "license": "Pexels License (free to use)",
+   "alt": "Open-plan office with white desks and linear lights",
+   "files": {
+    "d": "assets/images/office/office-01-d.webp",
+    "t": "assets/images/office/office-01-t.webp",
+    "m": "assets/images/office/office-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-hvac-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "office-02",
+   "category": "office",
+   "pexelsId": 33827318,
+   "source": "https://www.pexels.com/photo/33827318/",
+   "license": "Pexels License (free to use)",
+   "alt": "Office workstations with wooden partitions and planters",
+   "files": {
+    "d": "assets/images/office/office-02-d.webp",
+    "t": "assets/images/office/office-02-t.webp",
+    "m": "assets/images/office/office-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-flooring-designs"
+   ],
+   "note": ""
+  },
+  {
+   "id": "office-03",
+   "category": "office",
+   "pexelsId": 36631699,
+   "source": "https://www.pexels.com/photo/36631699/",
+   "license": "Pexels License (free to use)",
+   "alt": "Large office floor with workstation cubicles",
+   "files": {
+    "d": "assets/images/office/office-03-d.webp",
+    "t": "assets/images/office/office-03-t.webp",
+    "m": "assets/images/office/office-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1573
+   ],
+   "usedOn": [],
+   "note": ""
+  },
+  {
+   "id": "office-04",
+   "category": "office",
+   "pexelsId": 5511099,
+   "source": "https://www.pexels.com/photo/5511099/",
+   "license": "Pexels License (free to use)",
+   "alt": "Office with ergonomic chairs and grid ceiling",
+   "files": {
+    "d": "assets/images/office/office-04-d.webp",
+    "t": "assets/images/office/office-04-t.webp",
+    "m": "assets/images/office/office-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-false-ceiling"
+   ],
+   "note": ""
+  },
+  {
+   "id": "office-05",
+   "category": "office",
+   "pexelsId": 8606292,
+   "source": "https://www.pexels.com/photo/8606292/",
+   "license": "Pexels License (free to use)",
+   "alt": "Manager cabin with a wooden desk and indoor plant",
+   "files": {
+    "d": "assets/images/office/office-05-d.webp",
+    "t": "assets/images/office/office-05-t.webp",
+    "m": "assets/images/office/office-05-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1590
+   ],
+   "usedOn": [
+    "o-cabin-and-partitions"
+   ],
+   "note": ""
+  },
+  {
+   "id": "office-06",
+   "category": "office",
+   "pexelsId": 5511103,
+   "source": "https://www.pexels.com/photo/5511103/",
+   "license": "Pexels License (free to use)",
+   "alt": "Office reception lounge with a curved ceiling feature",
+   "files": {
+    "d": "assets/images/office/office-06-d.webp",
+    "t": "assets/images/office/office-06-t.webp",
+    "m": "assets/images/office/office-06-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-access-control-system",
+    "o-door-system"
+   ],
+   "note": ""
+  },
+  {
+   "id": "office-07",
+   "category": "office",
+   "pexelsId": 6899543,
+   "source": "https://www.pexels.com/photo/6899543/",
+   "license": "Pexels License (free to use)",
+   "alt": "Bright reception with a geometric wall and seating",
+   "files": {
+    "d": "assets/images/office/office-07-d.webp",
+    "t": "assets/images/office/office-07-t.webp",
+    "m": "assets/images/office/office-07-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-wall-designs",
+    "c-cabin-and-partitions"
+   ],
+   "note": ""
+  },
+  {
+   "id": "partition-01",
+   "category": "partition",
+   "pexelsId": 34823912,
+   "source": "https://www.pexels.com/photo/34823912/",
+   "license": "Pexels License (free to use)",
+   "alt": "Office cabins with frosted glass partitions",
+   "files": {
+    "d": "assets/images/partition/partition-01-d.webp",
+    "t": "assets/images/partition/partition-01-t.webp",
+    "m": "assets/images/partition/partition-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1714
+   ],
+   "usedOn": [
+    "o-door-system",
+    "o-cabin-and-partitions"
+   ],
+   "note": ""
+  },
+  {
+   "id": "partition-02",
+   "category": "partition",
+   "pexelsId": 5511124,
+   "source": "https://www.pexels.com/photo/5511124/",
+   "license": "Pexels License (free to use)",
+   "alt": "Conference room behind a patterned glass partition",
+   "files": {
+    "d": "assets/images/partition/partition-02-d.webp",
+    "t": "assets/images/partition/partition-02-t.webp",
+    "m": "assets/images/partition/partition-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-cabin-and-partitions"
+   ],
+   "note": ""
+  },
+  {
+   "id": "partition-03",
+   "category": "partition",
+   "pexelsId": 5511129,
+   "source": "https://www.pexels.com/photo/5511129/",
+   "license": "Pexels License (free to use)",
+   "alt": "Meeting room with glass walls and orange chairs",
+   "files": {
+    "d": "assets/images/partition/partition-03-d.webp",
+    "t": "assets/images/partition/partition-03-t.webp",
+    "m": "assets/images/partition/partition-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-cabin-and-partitions",
+    "c-cabin-and-partitions"
+   ],
+   "note": ""
+  },
+  {
+   "id": "partition-04",
+   "category": "partition",
+   "pexelsId": 40325299,
+   "source": "https://www.pexels.com/photo/40325299/",
+   "license": "Pexels License (free to use)",
+   "alt": "Empty office floor with glass partition cabins",
+   "files": {
+    "d": "assets/images/partition/partition-04-d.webp",
+    "t": "assets/images/partition/partition-04-t.webp",
+    "m": "assets/images/partition/partition-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-glazing-cladding",
+    "c-cabin-and-partitions"
+   ],
+   "note": ""
+  },
+  {
+   "id": "ceiling-01",
+   "category": "ceiling",
+   "pexelsId": 4064449,
+   "source": "https://www.pexels.com/photo/4064449/",
+   "license": "Pexels License (free to use)",
+   "alt": "Circular suspended light rings on a dark ceiling",
+   "files": {
+    "d": "assets/images/ceiling/ceiling-01-d.webp",
+    "t": "assets/images/ceiling/ceiling-01-t.webp",
+    "m": "assets/images/ceiling/ceiling-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1500
+   ],
+   "usedOn": [
+    "o-false-ceiling",
+    "c-false-ceiling"
+   ],
+   "note": ""
+  },
+  {
+   "id": "ceiling-02",
+   "category": "ceiling",
+   "pexelsId": 6333740,
+   "source": "https://www.pexels.com/photo/6333740/",
+   "license": "Pexels License (free to use)",
+   "alt": "Round recessed light openings in a white ceiling",
+   "files": {
+    "d": "assets/images/ceiling/ceiling-02-d.webp",
+    "t": "assets/images/ceiling/ceiling-02-t.webp",
+    "m": "assets/images/ceiling/ceiling-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "o-false-ceiling"
+   ],
+   "note": ""
+  },
+  {
+   "id": "ceiling-03",
+   "category": "ceiling",
+   "pexelsId": 1163109,
+   "source": "https://www.pexels.com/photo/1163109/",
+   "license": "Pexels License (free to use)",
+   "alt": "Ceiling with pendant lights and cassette air-conditioning",
+   "files": {
+    "d": "assets/images/ceiling/ceiling-03-d.webp",
+    "t": "assets/images/ceiling/ceiling-03-t.webp",
+    "m": "assets/images/ceiling/ceiling-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-hvac-works",
+    "c-false-ceiling",
+    "c-hvac-works"
+   ],
+   "note": "Shows cassette AC units – used for HVAC pages too."
+  },
+  {
+   "id": "ceiling-04",
+   "category": "ceiling",
+   "pexelsId": 8682781,
+   "source": "https://www.pexels.com/photo/8682781/",
+   "license": "Pexels License (free to use)",
+   "alt": "Office corridor with a continuous linear lighting ceiling",
+   "files": {
+    "d": "assets/images/ceiling/ceiling-04-d.webp",
+    "t": "assets/images/ceiling/ceiling-04-t.webp",
+    "m": "assets/images/ceiling/ceiling-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "o-false-ceiling"
+   ],
+   "note": ""
+  },
+  {
+   "id": "glazing-01",
+   "category": "glazing",
+   "pexelsId": 3137686,
+   "source": "https://www.pexels.com/photo/3137686/",
+   "license": "Pexels License (free to use)",
+   "alt": "Glass curtain wall of a modern office building",
+   "files": {
+    "d": "assets/images/glazing/glazing-01-d.webp",
+    "t": "assets/images/glazing/glazing-01-t.webp",
+    "m": "assets/images/glazing/glazing-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-glazing-cladding"
+   ],
+   "note": ""
+  },
+  {
+   "id": "glazing-02",
+   "category": "glazing",
+   "pexelsId": 31768375,
+   "source": "https://www.pexels.com/photo/31768375/",
+   "license": "Pexels License (free to use)",
+   "alt": "Reflective blue glass facade with wave-shaped panels",
+   "files": {
+    "d": "assets/images/glazing/glazing-02-d.webp",
+    "t": "assets/images/glazing/glazing-02-t.webp",
+    "m": "assets/images/glazing/glazing-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1699
+   ],
+   "usedOn": [
+    "c-glazing-cladding"
+   ],
+   "note": ""
+  },
+  {
+   "id": "glazing-03",
+   "category": "glazing",
+   "pexelsId": 35758419,
+   "source": "https://www.pexels.com/photo/35758419/",
+   "license": "Pexels License (free to use)",
+   "alt": "Angular glass building facade against a clear sky",
+   "files": {
+    "d": "assets/images/glazing/glazing-03-d.webp",
+    "t": "assets/images/glazing/glazing-03-t.webp",
+    "m": "assets/images/glazing/glazing-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "c-glazing-cladding"
+   ],
+   "note": ""
+  },
+  {
+   "id": "glazing-04",
+   "category": "glazing",
+   "pexelsId": 9901861,
+   "source": "https://www.pexels.com/photo/9901861/",
+   "license": "Pexels License (free to use)",
+   "alt": "Aluminium and glass facade system",
+   "files": {
+    "d": "assets/images/glazing/glazing-04-d.webp",
+    "t": "assets/images/glazing/glazing-04-t.webp",
+    "m": "assets/images/glazing/glazing-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-glazing-cladding"
+   ],
+   "note": ""
+  },
+  {
+   "id": "glazing-05",
+   "category": "glazing",
+   "pexelsId": 29168214,
+   "source": "https://www.pexels.com/photo/29168214/",
+   "license": "Pexels License (free to use)",
+   "alt": "Modern glass facade with reflections and lighting",
+   "files": {
+    "d": "assets/images/glazing/glazing-05-d.webp",
+    "t": "assets/images/glazing/glazing-05-t.webp",
+    "m": "assets/images/glazing/glazing-05-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1800
+   ],
+   "usedOn": [
+    "o-glazing-cladding",
+    "c-glazing-cladding"
+   ],
+   "note": ""
+  },
+  {
+   "id": "floor-01",
+   "category": "floor",
+   "pexelsId": 15011349,
+   "source": "https://www.pexels.com/photo/15011349/",
+   "license": "Pexels License (free to use)",
+   "alt": "Entrance with a polished marble floor and planters",
+   "files": {
+    "d": "assets/images/floor/floor-01-d.webp",
+    "t": "assets/images/floor/floor-01-t.webp",
+    "m": "assets/images/floor/floor-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3000
+   ],
+   "usedOn": [
+    "o-flooring-designs",
+    "c-flooring-designs"
+   ],
+   "note": ""
+  },
+  {
+   "id": "floor-02",
+   "category": "floor",
+   "pexelsId": 35215422,
+   "source": "https://www.pexels.com/photo/35215422/",
+   "license": "Pexels License (free to use)",
+   "alt": "Corridor with beige stone flooring and cove lighting",
+   "files": {
+    "d": "assets/images/floor/floor-02-d.webp",
+    "t": "assets/images/floor/floor-02-t.webp",
+    "m": "assets/images/floor/floor-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3200
+   ],
+   "usedOn": [
+    "o-flooring-designs"
+   ],
+   "note": ""
+  },
+  {
+   "id": "floor-03",
+   "category": "floor",
+   "pexelsId": 15274972,
+   "source": "https://www.pexels.com/photo/15274972/",
+   "license": "Pexels License (free to use)",
+   "alt": "Close-up of new engineered wood flooring",
+   "files": {
+    "d": "assets/images/floor/floor-03-d.webp",
+    "t": "assets/images/floor/floor-03-t.webp",
+    "m": "assets/images/floor/floor-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "o-flooring-designs"
+   ],
+   "note": ""
+  },
+  {
+   "id": "floor-04",
+   "category": "floor",
+   "pexelsId": 33685861,
+   "source": "https://www.pexels.com/photo/33685861/",
+   "license": "Pexels License (free to use)",
+   "alt": "Minimal space with marble flooring and wood details",
+   "files": {
+    "d": "assets/images/floor/floor-04-d.webp",
+    "t": "assets/images/floor/floor-04-t.webp",
+    "m": "assets/images/floor/floor-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3636
+   ],
+   "usedOn": [
+    "c-flooring-designs"
+   ],
+   "note": ""
+  },
+  {
+   "id": "cctv-01",
+   "category": "cctv",
+   "pexelsId": 13422379,
+   "source": "https://www.pexels.com/photo/13422379/",
+   "license": "Pexels License (free to use)",
+   "alt": "Bullet CCTV camera mounted on a wall",
+   "files": {
+    "d": "assets/images/cctv/cctv-01-d.webp",
+    "t": "assets/images/cctv/cctv-01-t.webp",
+    "m": "assets/images/cctv/cctv-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-cctv",
+    "c-cctv"
+   ],
+   "note": ""
+  },
+  {
+   "id": "cctv-02",
+   "category": "cctv",
+   "pexelsId": 5966513,
+   "source": "https://www.pexels.com/photo/5966513/",
+   "license": "Pexels License (free to use)",
+   "alt": "Dome surveillance camera close-up",
+   "files": {
+    "d": "assets/images/cctv/cctv-02-d.webp",
+    "t": "assets/images/cctv/cctv-02-t.webp",
+    "m": "assets/images/cctv/cctv-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-cctv",
+    "c-cctv"
+   ],
+   "note": ""
+  },
+  {
+   "id": "cctv-03",
+   "category": "cctv",
+   "pexelsId": 7635126,
+   "source": "https://www.pexels.com/photo/7635126/",
+   "license": "Pexels License (free to use)",
+   "alt": "Security camera on a building corner",
+   "files": {
+    "d": "assets/images/cctv/cctv-03-d.webp",
+    "t": "assets/images/cctv/cctv-03-t.webp",
+    "m": "assets/images/cctv/cctv-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-cctv"
+   ],
+   "note": ""
+  },
+  {
+   "id": "cctv-04",
+   "category": "cctv",
+   "pexelsId": 25384403,
+   "source": "https://www.pexels.com/photo/25384403/",
+   "license": "Pexels License (free to use)",
+   "alt": "Outdoor CCTV camera on a wall bracket",
+   "files": {
+    "d": "assets/images/cctv/cctv-04-d.webp",
+    "t": "assets/images/cctv/cctv-04-t.webp",
+    "m": "assets/images/cctv/cctv-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1800
+   ],
+   "usedOn": [
+    "o-cctv",
+    "c-cctv"
+   ],
+   "note": ""
+  },
+  {
+   "id": "access-01",
+   "category": "access",
+   "pexelsId": 37538043,
+   "source": "https://www.pexels.com/photo/37538043/",
+   "license": "Pexels License (free to use)",
+   "alt": "Fingerprint access control reader at a glass door",
+   "files": {
+    "d": "assets/images/access/access-01-d.webp",
+    "t": "assets/images/access/access-01-t.webp",
+    "m": "assets/images/access/access-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-access-control-system",
+    "c-access-control-system"
+   ],
+   "note": ""
+  },
+  {
+   "id": "access-02",
+   "category": "access",
+   "pexelsId": 33335255,
+   "source": "https://www.pexels.com/photo/33335255/",
+   "license": "Pexels License (free to use)",
+   "alt": "Card access reader in a commercial corridor",
+   "files": {
+    "d": "assets/images/access/access-02-d.webp",
+    "t": "assets/images/access/access-02-t.webp",
+    "m": "assets/images/access/access-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-access-control-system",
+    "c-access-control-system"
+   ],
+   "note": ""
+  },
+  {
+   "id": "hvac-01",
+   "category": "hvac",
+   "pexelsId": 8297856,
+   "source": "https://www.pexels.com/photo/8297856/",
+   "license": "Pexels License (free to use)",
+   "alt": "Exposed air ducts on a commercial ceiling",
+   "files": {
+    "d": "assets/images/hvac/hvac-01-d.webp",
+    "t": "assets/images/hvac/hvac-01-t.webp",
+    "m": "assets/images/hvac/hvac-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "o-hvac-works",
+    "c-hvac-works"
+   ],
+   "note": "Only HVAC-specific image; ceiling-03 shows cassette AC units."
+  },
+  {
+   "id": "door-01",
+   "category": "door",
+   "pexelsId": 32960963,
+   "source": "https://www.pexels.com/photo/32960963/",
+   "license": "Pexels License (free to use)",
+   "alt": "Entryway with an open slatted wooden door and a plant",
+   "files": {
+    "d": "assets/images/door/door-01-d.webp",
+    "t": "assets/images/door/door-01-t.webp",
+    "m": "assets/images/door/door-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3606
+   ],
+   "usedOn": [
+    "c-door-system"
+   ],
+   "note": ""
+  },
+  {
+   "id": "door-02",
+   "category": "door",
+   "pexelsId": 8134757,
+   "source": "https://www.pexels.com/photo/8134757/",
+   "license": "Pexels License (free to use)",
+   "alt": "Pair of modern flush doors on a wooden-panelled wall",
+   "files": {
+    "d": "assets/images/door/door-02-d.webp",
+    "t": "assets/images/door/door-02-t.webp",
+    "m": "assets/images/door/door-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1662
+   ],
+   "usedOn": [
+    "o-door-system",
+    "c-door-system"
+   ],
+   "note": ""
+  },
+  {
+   "id": "door-03",
+   "category": "door",
+   "pexelsId": 36777887,
+   "source": "https://www.pexels.com/photo/36777887/",
+   "license": "Pexels License (free to use)",
+   "alt": "Glazed double front door opening to a garden",
+   "files": {
+    "d": "assets/images/door/door-03-d.webp",
+    "t": "assets/images/door/door-03-t.webp",
+    "m": "assets/images/door/door-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1601
+   ],
+   "usedOn": [],
+   "note": ""
+  },
+  {
+   "id": "door-04",
+   "category": "door",
+   "pexelsId": 10099331,
+   "source": "https://www.pexels.com/photo/10099331/",
+   "license": "Pexels License (free to use)",
+   "alt": "Wooden main door beside a staircase",
+   "files": {
+    "d": "assets/images/door/door-04-d.webp",
+    "t": "assets/images/door/door-04-t.webp",
+    "m": "assets/images/door/door-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [],
+   "note": ""
+  },
+  {
+   "id": "door-05",
+   "category": "door",
+   "pexelsId": 5784960,
+   "source": "https://www.pexels.com/photo/5784960/",
+   "license": "Pexels License (free to use)",
+   "alt": "Foyer with a panelled wooden main door",
+   "files": {
+    "d": "assets/images/door/door-05-d.webp",
+    "t": "assets/images/door/door-05-t.webp",
+    "m": "assets/images/door/door-05-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [],
+   "note": ""
+  },
+  {
+   "id": "wall-01",
+   "category": "wall",
+   "pexelsId": 40808283,
+   "source": "https://www.pexels.com/photo/40808283/",
+   "license": "Pexels License (free to use)",
+   "alt": "Stone-cladded feature wall behind a white sofa",
+   "files": {
+    "d": "assets/images/wall/wall-01-d.webp",
+    "t": "assets/images/wall/wall-01-t.webp",
+    "m": "assets/images/wall/wall-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3000
+   ],
+   "usedOn": [
+    "h-wallpaper-design",
+    "o-wall-designs",
+    "c-wall-designs"
+   ],
+   "note": "Stone-cladded wall used as the closest wall-covering image."
+  },
+  {
+   "id": "fire-01",
+   "category": "fire",
+   "pexelsId": 19107333,
+   "source": "https://www.pexels.com/photo/19107333/",
+   "license": "Pexels License (free to use)",
+   "alt": "Fire extinguisher mounted on a white wall",
+   "files": {
+    "d": "assets/images/fire/fire-01-d.webp",
+    "t": "assets/images/fire/fire-01-t.webp",
+    "m": "assets/images/fire/fire-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-fire-and-safety",
+    "c-fire-and-safety"
+   ],
+   "note": ""
+  },
+  {
+   "id": "fire-02",
+   "category": "fire",
+   "pexelsId": 14824431,
+   "source": "https://www.pexels.com/photo/14824431/",
+   "license": "Pexels License (free to use)",
+   "alt": "Fire extinguisher in a red wall cabinet",
+   "files": {
+    "d": "assets/images/fire/fire-02-d.webp",
+    "t": "assets/images/fire/fire-02-t.webp",
+    "m": "assets/images/fire/fire-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "o-fire-and-safety",
+    "c-fire-and-safety"
+   ],
+   "note": ""
+  },
+  {
+   "id": "fire-03",
+   "category": "fire",
+   "pexelsId": 13756513,
+   "source": "https://www.pexels.com/photo/13756513/",
+   "license": "Pexels License (free to use)",
+   "alt": "Fire extinguisher along a commercial corridor",
+   "files": {
+    "d": "assets/images/fire/fire-03-d.webp",
+    "t": "assets/images/fire/fire-03-t.webp",
+    "m": "assets/images/fire/fire-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "o-fire-and-safety",
+    "c-fire-and-safety"
+   ],
+   "note": ""
+  },
+  {
+   "id": "lights-01",
+   "category": "lights",
+   "pexelsId": 37184393,
+   "source": "https://www.pexels.com/photo/37184393/",
+   "license": "Pexels License (free to use)",
+   "alt": "Contemporary pendant lights over a work area",
+   "files": {
+    "d": "assets/images/lights/lights-01-d.webp",
+    "t": "assets/images/lights/lights-01-t.webp",
+    "m": "assets/images/lights/lights-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-lights-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "lights-02",
+   "category": "lights",
+   "pexelsId": 33312368,
+   "source": "https://www.pexels.com/photo/33312368/",
+   "license": "Pexels License (free to use)",
+   "alt": "Glass pendant lights in a modern interior",
+   "files": {
+    "d": "assets/images/lights/lights-02-d.webp",
+    "t": "assets/images/lights/lights-02-t.webp",
+    "m": "assets/images/lights/lights-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3200
+   ],
+   "usedOn": [
+    "o-lights-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "lights-03",
+   "category": "lights",
+   "pexelsId": 37013105,
+   "source": "https://www.pexels.com/photo/37013105/",
+   "license": "Pexels License (free to use)",
+   "alt": "Globe pendant lights in a ceiling grid",
+   "files": {
+    "d": "assets/images/lights/lights-03-d.webp",
+    "t": "assets/images/lights/lights-03-t.webp",
+    "m": "assets/images/lights/lights-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3200
+   ],
+   "usedOn": [
+    "o-lights-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "lights-04",
+   "category": "lights",
+   "pexelsId": 426443,
+   "source": "https://www.pexels.com/photo/426443/",
+   "license": "Pexels License (free to use)",
+   "alt": "Three warm pendant lamps in a dim room",
+   "files": {
+    "d": "assets/images/lights/lights-04-d.webp",
+    "t": "assets/images/lights/lights-04-t.webp",
+    "m": "assets/images/lights/lights-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1630
+   ],
+   "usedOn": [
+    "c-lights-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "lights-05",
+   "category": "lights",
+   "pexelsId": 41331395,
+   "source": "https://www.pexels.com/photo/41331395/",
+   "license": "Pexels License (free to use)",
+   "alt": "Indoor pendant lighting feature",
+   "files": {
+    "d": "assets/images/lights/lights-05-d.webp",
+    "t": "assets/images/lights/lights-05-t.webp",
+    "m": "assets/images/lights/lights-05-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "o-lights-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "lights-06",
+   "category": "lights",
+   "pexelsId": 1654760,
+   "source": "https://www.pexels.com/photo/1654760/",
+   "license": "Pexels License (free to use)",
+   "alt": "Decorative ceiling lamps in a restaurant",
+   "files": {
+    "d": "assets/images/lights/lights-06-d.webp",
+    "t": "assets/images/lights/lights-06-t.webp",
+    "m": "assets/images/lights/lights-06-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "c-lights-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "network-01",
+   "category": "network",
+   "pexelsId": 2881229,
+   "source": "https://www.pexels.com/photo/2881229/",
+   "license": "Pexels License (free to use)",
+   "alt": "Fibre cables connected to a network switch",
+   "files": {
+    "d": "assets/images/network/network-01-d.webp",
+    "t": "assets/images/network/network-01-t.webp",
+    "m": "assets/images/network/network-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1597
+   ],
+   "usedOn": [
+    "o-network-control",
+    "c-network-control"
+   ],
+   "note": ""
+  },
+  {
+   "id": "network-02",
+   "category": "network",
+   "pexelsId": 6466141,
+   "source": "https://www.pexels.com/photo/6466141/",
+   "license": "Pexels License (free to use)",
+   "alt": "Network server racks in an equipment room",
+   "files": {
+    "d": "assets/images/network/network-02-d.webp",
+    "t": "assets/images/network/network-02-t.webp",
+    "m": "assets/images/network/network-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-network-control",
+    "c-network-control"
+   ],
+   "note": ""
+  },
+  {
+   "id": "network-03",
+   "category": "network",
+   "pexelsId": 442150,
+   "source": "https://www.pexels.com/photo/442150/",
+   "license": "Pexels License (free to use)",
+   "alt": "Engineer organising cables in a server rack",
+   "files": {
+    "d": "assets/images/network/network-03-d.webp",
+    "t": "assets/images/network/network-03-t.webp",
+    "m": "assets/images/network/network-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "o-network-control",
+    "c-network-control"
+   ],
+   "note": ""
+  },
+  {
+   "id": "vc-01",
+   "category": "vc",
+   "pexelsId": 236730,
+   "source": "https://www.pexels.com/photo/236730/",
+   "license": "Pexels License (free to use)",
+   "alt": "Conference room with a wall-mounted screen",
+   "files": {
+    "d": "assets/images/vc/vc-01-d.webp",
+    "t": "assets/images/vc/vc-01-t.webp",
+    "m": "assets/images/vc/vc-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1800
+   ],
+   "usedOn": [
+    "o-video-conferencing-works",
+    "c-video-conferencing-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "vc-02",
+   "category": "vc",
+   "pexelsId": 6949365,
+   "source": "https://www.pexels.com/photo/6949365/",
+   "license": "Pexels License (free to use)",
+   "alt": "Conference table with a touch control panel",
+   "files": {
+    "d": "assets/images/vc/vc-02-d.webp",
+    "t": "assets/images/vc/vc-02-t.webp",
+    "m": "assets/images/vc/vc-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "o-video-conferencing-works",
+    "c-video-conferencing-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "vc-03",
+   "category": "vc",
+   "pexelsId": 39190496,
+   "source": "https://www.pexels.com/photo/39190496/",
+   "license": "Pexels License (free to use)",
+   "alt": "Video call on a large screen in an office",
+   "files": {
+    "d": "assets/images/vc/vc-03-d.webp",
+    "t": "assets/images/vc/vc-03-t.webp",
+    "m": "assets/images/vc/vc-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1350
+   ],
+   "usedOn": [
+    "o-video-conferencing-works",
+    "c-video-conferencing-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "paint-01",
+   "category": "paint",
+   "pexelsId": 6764275,
+   "source": "https://www.pexels.com/photo/6764275/",
+   "license": "Pexels License (free to use)",
+   "alt": "Painter rolling grey paint onto a wall",
+   "files": {
+    "d": "assets/images/paint/paint-01-d.webp",
+    "t": "assets/images/paint/paint-01-t.webp",
+    "m": "assets/images/paint/paint-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3595
+   ],
+   "usedOn": [
+    "h-home-painting-services"
+   ],
+   "note": ""
+  },
+  {
+   "id": "paint-02",
+   "category": "paint",
+   "pexelsId": 5583116,
+   "source": "https://www.pexels.com/photo/5583116/",
+   "license": "Pexels License (free to use)",
+   "alt": "Paint roller on a freshly painted white wall",
+   "files": {
+    "d": "assets/images/paint/paint-02-d.webp",
+    "t": "assets/images/paint/paint-02-t.webp",
+    "m": "assets/images/paint/paint-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-home-painting-services"
+   ],
+   "note": ""
+  },
+  {
+   "id": "paint-03",
+   "category": "paint",
+   "pexelsId": 6474471,
+   "source": "https://www.pexels.com/photo/6474471/",
+   "license": "Pexels License (free to use)",
+   "alt": "Painter coating a wall in an unfinished room",
+   "files": {
+    "d": "assets/images/paint/paint-03-d.webp",
+    "t": "assets/images/paint/paint-03-t.webp",
+    "m": "assets/images/paint/paint-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-home-painting-services"
+   ],
+   "note": ""
+  },
+  {
+   "id": "electric-01",
+   "category": "electric",
+   "pexelsId": 14129562,
+   "source": "https://www.pexels.com/photo/14129562/",
+   "license": "Pexels License (free to use)",
+   "alt": "Modular electrical switches on a white wall",
+   "files": {
+    "d": "assets/images/electric/electric-01-d.webp",
+    "t": "assets/images/electric/electric-01-t.webp",
+    "m": "assets/images/electric/electric-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-electrical-and-plumbing-work"
+   ],
+   "note": "No plumbing-specific photo available; closest relevant electrical image used."
+  },
+  {
+   "id": "electric-02",
+   "category": "electric",
+   "pexelsId": 8488059,
+   "source": "https://www.pexels.com/photo/8488059/",
+   "license": "Pexels License (free to use)",
+   "alt": "Electrical junction box with organised wiring",
+   "files": {
+    "d": "assets/images/electric/electric-02-d.webp",
+    "t": "assets/images/electric/electric-02-t.webp",
+    "m": "assets/images/electric/electric-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1800
+   ],
+   "usedOn": [
+    "h-electrical-and-plumbing-work"
+   ],
+   "note": "Closest relevant image for electrical and plumbing work."
+  },
+  {
+   "id": "outdoor-01",
+   "category": "outdoor",
+   "pexelsId": 25489348,
+   "source": "https://www.pexels.com/photo/25489348/",
+   "license": "Pexels License (free to use)",
+   "alt": "Garden seating area with plants over the table",
+   "files": {
+    "d": "assets/images/outdoor/outdoor-01-d.webp",
+    "t": "assets/images/outdoor/outdoor-01-t.webp",
+    "m": "assets/images/outdoor/outdoor-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-outdoor-utility-area-space-planning"
+   ],
+   "note": ""
+  },
+  {
+   "id": "outdoor-02",
+   "category": "outdoor",
+   "pexelsId": 5028910,
+   "source": "https://www.pexels.com/photo/5028910/",
+   "license": "Pexels License (free to use)",
+   "alt": "Lounge chair on a wooden tropical terrace",
+   "files": {
+    "d": "assets/images/outdoor/outdoor-02-d.webp",
+    "t": "assets/images/outdoor/outdoor-02-t.webp",
+    "m": "assets/images/outdoor/outdoor-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-outdoor-utility-area-space-planning"
+   ],
+   "note": ""
+  },
+  {
+   "id": "outdoor-03",
+   "category": "outdoor",
+   "pexelsId": 7402403,
+   "source": "https://www.pexels.com/photo/7402403/",
+   "license": "Pexels License (free to use)",
+   "alt": "Indoor plants on a sunny wooden deck",
+   "files": {
+    "d": "assets/images/outdoor/outdoor-03-d.webp",
+    "t": "assets/images/outdoor/outdoor-03-t.webp",
+    "m": "assets/images/outdoor/outdoor-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-outdoor-utility-area-space-planning"
+   ],
+   "note": ""
+  },
+  {
+   "id": "outdoor-04",
+   "category": "outdoor",
+   "pexelsId": 31672950,
+   "source": "https://www.pexels.com/photo/31672950/",
+   "license": "Pexels License (free to use)",
+   "alt": "Balcony with a bistro table and folding chairs",
+   "files": {
+    "d": "assets/images/outdoor/outdoor-04-d.webp",
+    "t": "assets/images/outdoor/outdoor-04-t.webp",
+    "m": "assets/images/outdoor/outdoor-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-outdoor-utility-area-space-planning"
+   ],
+   "note": ""
+  },
+  {
+   "id": "restaurant-01",
+   "category": "restaurant",
+   "pexelsId": 7908642,
+   "source": "https://www.pexels.com/photo/7908642/",
+   "license": "Pexels License (free to use)",
+   "alt": "Restaurant with double-height glazing and pendant lights",
+   "files": {
+    "d": "assets/images/restaurant/restaurant-01-d.webp",
+    "t": "assets/images/restaurant/restaurant-01-t.webp",
+    "m": "assets/images/restaurant/restaurant-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3200
+   ],
+   "usedOn": [
+    "c-glazing-cladding",
+    "c-hvac-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "restaurant-02",
+   "category": "restaurant",
+   "pexelsId": 7955383,
+   "source": "https://www.pexels.com/photo/7955383/",
+   "license": "Pexels License (free to use)",
+   "alt": "Cafe interior with woven pendant lamps",
+   "files": {
+    "d": "assets/images/restaurant/restaurant-02-d.webp",
+    "t": "assets/images/restaurant/restaurant-02-t.webp",
+    "m": "assets/images/restaurant/restaurant-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3200
+   ],
+   "usedOn": [
+    "c-false-ceiling",
+    "c-lights-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "restaurant-03",
+   "category": "restaurant",
+   "pexelsId": 9155043,
+   "source": "https://www.pexels.com/photo/9155043/",
+   "license": "Pexels License (free to use)",
+   "alt": "Bar counter with patterned tiles and wooden stools",
+   "files": {
+    "d": "assets/images/restaurant/restaurant-03-d.webp",
+    "t": "assets/images/restaurant/restaurant-03-t.webp",
+    "m": "assets/images/restaurant/restaurant-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3200
+   ],
+   "usedOn": [
+    "c-wall-designs"
+   ],
+   "note": ""
+  },
+  {
+   "id": "restaurant-04",
+   "category": "restaurant",
+   "pexelsId": 8753820,
+   "source": "https://www.pexels.com/photo/8753820/",
+   "license": "Pexels License (free to use)",
+   "alt": "Bright cafe counter with open shelving",
+   "files": {
+    "d": "assets/images/restaurant/restaurant-04-d.webp",
+    "t": "assets/images/restaurant/restaurant-04-t.webp",
+    "m": "assets/images/restaurant/restaurant-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "c-flooring-designs"
+   ],
+   "note": ""
+  },
+  {
+   "id": "retail-01",
+   "category": "retail",
+   "pexelsId": 31318437,
+   "source": "https://www.pexels.com/photo/31318437/",
+   "license": "Pexels License (free to use)",
+   "alt": "Retail store with track lighting and lounge seating",
+   "files": {
+    "d": "assets/images/retail/retail-01-d.webp",
+    "t": "assets/images/retail/retail-01-t.webp",
+    "m": "assets/images/retail/retail-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3200
+   ],
+   "usedOn": [
+    "c-false-ceiling",
+    "c-access-control-system",
+    "c-cabin-and-partitions",
+    "c-lights-works"
+   ],
+   "note": ""
+  },
+  {
+   "id": "retail-02",
+   "category": "retail",
+   "pexelsId": 16176573,
+   "source": "https://www.pexels.com/photo/16176573/",
+   "license": "Pexels License (free to use)",
+   "alt": "Boutique store with display racks and a mirror",
+   "files": {
+    "d": "assets/images/retail/retail-02-d.webp",
+    "t": "assets/images/retail/retail-02-t.webp",
+    "m": "assets/images/retail/retail-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "c-cctv",
+    "c-door-system"
+   ],
+   "note": ""
+  },
+  {
+   "id": "retail-03",
+   "category": "retail",
+   "pexelsId": 40096832,
+   "source": "https://www.pexels.com/photo/40096832/",
+   "license": "Pexels License (free to use)",
+   "alt": "Clothing store with display tables and wall racks",
+   "files": {
+    "d": "assets/images/retail/retail-03-d.webp",
+    "t": "assets/images/retail/retail-03-t.webp",
+    "m": "assets/images/retail/retail-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3200
+   ],
+   "usedOn": [
+    "c-flooring-designs",
+    "c-wall-designs"
+   ],
+   "note": ""
+  },
+  {
+   "id": "plan-01",
+   "category": "plan",
+   "pexelsId": 5292237,
+   "source": "https://www.pexels.com/photo/5292237/",
+   "license": "Pexels License (free to use)",
+   "alt": "Designer sketching a floor plan",
+   "files": {
+    "d": "assets/images/plan/plan-01-d.webp",
+    "t": "assets/images/plan/plan-01-t.webp",
+    "m": "assets/images/plan/plan-01-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-indoor-space-planning"
+   ],
+   "note": ""
+  },
+  {
+   "id": "plan-02",
+   "category": "plan",
+   "pexelsId": 6568666,
+   "source": "https://www.pexels.com/photo/6568666/",
+   "license": "Pexels License (free to use)",
+   "alt": "Designers reviewing material samples on a plan",
+   "files": {
+    "d": "assets/images/plan/plan-02-d.webp",
+    "t": "assets/images/plan/plan-02-t.webp",
+    "m": "assets/images/plan/plan-02-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    1600
+   ],
+   "usedOn": [
+    "h-indoor-space-planning"
+   ],
+   "note": ""
+  },
+  {
+   "id": "plan-03",
+   "category": "plan",
+   "pexelsId": 6568689,
+   "source": "https://www.pexels.com/photo/6568689/",
+   "license": "Pexels License (free to use)",
+   "alt": "Designer holding a layout and wood samples",
+   "files": {
+    "d": "assets/images/plan/plan-03-d.webp",
+    "t": "assets/images/plan/plan-03-t.webp",
+    "m": "assets/images/plan/plan-03-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-indoor-space-planning"
+   ],
+   "note": ""
+  },
+  {
+   "id": "plan-04",
+   "category": "plan",
+   "pexelsId": 4977399,
+   "source": "https://www.pexels.com/photo/4977399/",
+   "license": "Pexels License (free to use)",
+   "alt": "Client reviewing a design on a laptop with material samples",
+   "files": {
+    "d": "assets/images/plan/plan-04-d.webp",
+    "t": "assets/images/plan/plan-04-t.webp",
+    "m": "assets/images/plan/plan-04-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-indoor-space-planning"
+   ],
+   "note": ""
+  },
+  {
+   "id": "plan-05",
+   "category": "plan",
+   "pexelsId": 5292234,
+   "source": "https://www.pexels.com/photo/5292234/",
+   "license": "Pexels License (free to use)",
+   "alt": "Designer working on drawings at a desk",
+   "files": {
+    "d": "assets/images/plan/plan-05-d.webp",
+    "t": "assets/images/plan/plan-05-t.webp",
+    "m": "assets/images/plan/plan-05-m.webp"
+   },
+   "sizes": {
+    "d": [
+     1600,
+     900
+    ],
+    "t": [
+     1200,
+     900
+    ],
+    "m": [
+     800,
+     1000
+    ]
+   },
+   "orig": [
+    2400,
+    3600
+   ],
+   "usedOn": [
+    "h-indoor-space-planning"
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob:; frame-src 'self'; connect-src 'self' https://api.github.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Visual editor</title>
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<script defer src="../assets/js/site-config.js"></script><script defer src="../assets/js/xlsx.js"></script><script defer src="../assets/js/core.js"></script><script defer src="../assets/js/admin-common.js"></script><script defer src="../assets/js/editor.js"></script>
+</head>
+<body class="admin a-editor" data-page="admin-editor">
+<div class="ed">
+ <header class="ed-top">
+  <a class="a-btn a-btn--sm" href="index.html">← Dashboard</a>
+  <label class="sr-only" for="ed-page">Page</label><select id="ed-page"></select>
+  <div class="ed-dev" role="group" aria-label="Preview device">
+   <button type="button" data-dev="mobile" aria-pressed="false">Mobile</button><button type="button" data-dev="tablet" aria-pressed="false">Tablet</button><button type="button" data-dev="desktop" aria-pressed="false">Laptop</button>
+  </div>
+  <div class="ed-hist" id="ed-hist"></div>
+  <button class="a-btn a-btn--sm" id="ed-preview" type="button">Preview</button>
+  <a class="a-btn a-btn--sm a-btn--ok" href="index.html" id="ed-publish">Publish…</a>
+  <span class="ed-status" id="ed-status" role="status">Changes save automatically as a draft</span>
+ </header>
+ <div class="ed-body">
+  <aside class="ed-panel" aria-label="Editor panel">
+   <div class="a-tabs" role="tablist"><button class="a-tab" type="button" data-tab="element" aria-selected="true">Element</button><button class="a-tab" type="button" data-tab="sections" aria-selected="false">Sections</button></div>
+   <div class="ed-pane" id="ed-pane"></div>
+  </aside>
+  <div class="ed-stage"><div class="ed-frame-wrap"><iframe id="ed-frame" title="Page being edited"></iframe></div></div>
+ </div>
+</div>
+</body>
+</html>

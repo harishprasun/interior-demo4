@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob:; frame-src 'self'; connect-src 'self' https://api.github.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Owner panel</title>
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<script defer src="../assets/js/site-config.js"></script><script defer src="../assets/js/xlsx.js"></script><script defer src="../assets/js/core.js"></script><script defer src="../assets/js/admin-common.js"></script><script defer src="../assets/js/owner.js"></script>
+</head>
+<body class="admin" data-page="admin-owner">
+<main class="a-login" id="o-login">
+ <form class="a-card" id="o-form" novalidate>
+  <div class="a-brand"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 2 38 20 20 38 2 20Z"/><path d="M13 27V19a7 7 0 0 1 14 0v8"/><path d="M20 12v15M9 27h22"/></svg><span>Owner panel</span></div>
+  <h1>Website provider sign in</h1>
+  <div class="a-field"><label for="o-pw">Owner password</label><input id="o-pw" type="password" autocomplete="current-password" required></div>
+  <button class="a-btn a-btn--primary" type="submit">Sign in</button>
+  <p id="o-msg" role="alert"></p>
+ </form>
+</main>
+<div class="a-app" id="o-app" hidden>
+ <header class="a-top"><div class="a-brand"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 2 38 20 20 38 2 20Z"/><path d="M13 27V19a7 7 0 0 1 14 0v8"/><path d="M20 12v15M9 27h22"/></svg><span>Owner panel</span></div><button class="a-btn a-btn--sm" id="o-logout" type="button">Sign out</button></header>
+ <main class="a-main" id="o-main"></main>
+</div>
+</body>
+</html>
